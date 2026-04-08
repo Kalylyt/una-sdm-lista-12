@@ -1,0 +1,6 @@
+@NikeStoreApi_HostAddress = http://localhost:5062
+
+GET {{NikeStoreApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
